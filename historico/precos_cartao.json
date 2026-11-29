@@ -21245,6 +21245,19 @@
         "vendedor": "Leonfer",
         "tamanho": "55",
         "timestamp": "2026-11-28T21:39:25.690364"
+      },
+      {
+        "site": "KaBuM!",
+        "via": "",
+        "nome_produto": "Smart TV TCL 55 Polegadas QD-Mini LED 4K C6K WiFi Bluetooth Google TV 4 HDMI 144Hz HDR10+ 55C6K",
+        "preco": 4954.0,
+        "preco_pix": 4954.0,
+        "parcelas": 10,
+        "valor_parcela": 495.4,
+        "url": "https://www.kabum.com.br/produto/911482/smart-tv-4k-tcl-qd-mini-led-55-com-hdmi-2-1-dolby-vision-iq-subwoofer-144hz-vrr-e-wi-fi-55c6k-bivolt",
+        "vendedor": "Leonfer",
+        "tamanho": "55",
+        "timestamp": "2026-11-28T22:56:46.909208"
       }
     ]
   },
@@ -45042,6 +45055,32 @@
         "vendedor": "Magalu",
         "tamanho": "65",
         "timestamp": "2026-11-28T21:39:25.725169"
+      },
+      {
+        "site": "KaBuM!",
+        "via": "",
+        "nome_produto": "Smart TV TCL 65 Polegadas QD-Mini LED 4K C6K WiFi Bluetooth Google TV 4 HDMI 144Hz HDR10+ 65C6K",
+        "preco": 6152.4,
+        "preco_pix": 6152.4,
+        "parcelas": 10,
+        "valor_parcela": 615.24,
+        "url": "https://www.kabum.com.br/produto/911480/smart-tv-4k-tcl-qd-mini-led-65-com-hdmi-2-1-dolby-vision-iq-subwoofer-144hz-vrr-e-wi-fi-65c6k-bivolt",
+        "vendedor": "Leonfer",
+        "tamanho": "65",
+        "timestamp": "2026-11-28T22:56:46.960440"
+      },
+      {
+        "site": "KaBuM!",
+        "via": "",
+        "nome_produto": "Smart TV  65\" TCL 4K UHD MiniLED 65C6K 120Hz Google TV AiPQ Google Assistente 4 HDMI 2 USB",
+        "preco": 4399.0,
+        "preco_pix": 4399.0,
+        "parcelas": 10,
+        "valor_parcela": 439.9,
+        "url": "https://www.kabum.com.br/produto/938060/smart-tv-65-tcl-4k-uhd-miniled-65c6k-120hz-google-tv-aipq-google-assistente-4-hdmi-2-usb",
+        "vendedor": "Magalu",
+        "tamanho": "65",
+        "timestamp": "2026-11-28T22:56:46.960440"
       }
     ]
   },
