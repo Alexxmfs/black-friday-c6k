@@ -21414,6 +21414,32 @@
         "vendedor": "Magalu",
         "tamanho": "55",
         "timestamp": "2026-12-01T12:01:01.552502"
+      },
+      {
+        "site": "Magazine Luiza",
+        "via": "Zoom",
+        "nome_produto": "Smart TV 55\" TCL 4K UHD MiniLED 55C6K 120Hz Google TV Google Assistent",
+        "preco": 4099.0,
+        "preco_pix": 3894.05,
+        "parcelas": 10,
+        "valor_parcela": 409.9,
+        "url": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+        "vendedor": "Magazine Luiza",
+        "tamanho": "55",
+        "timestamp": "2026-12-02T10:02:32.435166"
+      },
+      {
+        "site": "KaBuM!",
+        "via": "",
+        "nome_produto": "Smart TV 55\" TCL 4K UHD MiniLED 55C6K 120Hz Google TV AiPQ Google Assistente 4 HDMI 2 USB",
+        "preco": 4099.0,
+        "preco_pix": 4099.0,
+        "parcelas": 10,
+        "valor_parcela": 409.9,
+        "url": "https://www.kabum.com.br/produto/938048/smart-tv-55-tcl-4k-uhd-miniled-55c6k-120hz-google-tv-aipq-google-assistente-4-hdmi-2-usb",
+        "vendedor": "Magalu",
+        "tamanho": "55",
+        "timestamp": "2026-12-02T10:02:32.435166"
       }
     ]
   },
@@ -45705,6 +45731,32 @@
         "vendedor": "Magalu",
         "tamanho": "65",
         "timestamp": "2026-12-01T12:01:01.609127"
+      },
+      {
+        "site": "Magazine Luiza",
+        "via": "Zoom",
+        "nome_produto": "Smart TV  65\" TCL 4K UHD MiniLED 65C6K 120Hz Google TV Google Assisten",
+        "preco": 5099.0,
+        "preco_pix": 4844.05,
+        "parcelas": 10,
+        "valor_parcela": 509.9,
+        "url": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-65-tcl-4k-65c6k",
+        "vendedor": "Magazine Luiza",
+        "tamanho": "65",
+        "timestamp": "2026-12-02T10:02:32.494334"
+      },
+      {
+        "site": "KaBuM!",
+        "via": "",
+        "nome_produto": "Smart TV  65\" TCL 4K UHD MiniLED 65C6K 120Hz Google TV AiPQ Google Assistente 4 HDMI 2 USB",
+        "preco": 5099.0,
+        "preco_pix": 5099.0,
+        "parcelas": 10,
+        "valor_parcela": 509.9,
+        "url": "https://www.kabum.com.br/produto/938060/smart-tv-65-tcl-4k-uhd-miniled-65c6k-120hz-google-tv-aipq-google-assistente-4-hdmi-2-usb",
+        "vendedor": "Magalu",
+        "tamanho": "65",
+        "timestamp": "2026-12-02T10:02:32.494334"
       }
     ]
   },
